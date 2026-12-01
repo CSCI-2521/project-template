@@ -15,10 +15,12 @@ rather than guessing.
      is for makes better guesses about everything you forgot to specify. -->
 
 **Purpose:**
+The Smart Study Planner helps college students organize courses, assignments, deadlines, and study schedules all in one place.
 
 **Who uses it:**
-
-**What kind of app:** (static-web, server-side web app, python-tool, other, see docs/course/tracks.md)
+College and university students who want a simpler way to track coursework and stay organized throughout the semester. 
+**What kind of app:** 
+server-side web app
 
 ---
 
